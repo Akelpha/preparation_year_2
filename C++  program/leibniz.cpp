@@ -1,3 +1,4 @@
+#define _USE_MATH_DEFINES
 #include <iostream>
 #include <iomanip>
 #include <cmath>
@@ -17,5 +18,6 @@ int main (){
     double approximation = 4*somme;
     cout << fixed<<setprecision(6);
     cout << "L'approximation de Pi est :"<< approximation <<endl;
+    cout << "La valeur de Pi est "<<M_PI<<endl;
     return 0;
 }
