@@ -56,7 +56,7 @@ int main() {
     if (e < 0) {
         cout << "Erreur : l'exposant doit etre positif." << endl;
         return 1;
-    }
+    }  
     cout << base << "^" << e << " : " << (puissance(base, e) == pow(base, e) ? "OK" : "ERREUR") << endl;
 
     return 0;

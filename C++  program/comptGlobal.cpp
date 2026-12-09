@@ -6,14 +6,13 @@ void incrementer(){
     static int cpt= 0;
     cpt++;
     int local = cpt * 10;
-    cout << "comoteur=" << cpt << ", local=" <<local <<"\n";
+    cout << "compteur=" << cpt << ", local=" <<local <<"\n";
 
 }
 int main(){
     incrementer();
     incrementer();
     incrementer();
-    // cout << "Valeur finale : compteur = "<< cpt << "\n";
     return 0;
 }
 
